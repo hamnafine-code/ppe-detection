@@ -1,0 +1,14 @@
+== challenge_set/black-construction-worker-18075617.webp
+{"workers":1,"violations":1,"details":[{"person_id":0,"bbox":[53.555572509765625,7.726049423217773,574.379638671875,900.0],"confidence":0.8181812167167664,"helmet":true,"vest":false,"violation":true,"reason":["no_vest"]}]}
+== challenge_set/construction-worker-smiling-isolated-white-background-40312729.webp
+{"workers":1,"violations":0,"details":[{"person_id":0,"bbox":[47.394859313964844,27.66031265258789,550.7372436523438,893.8601684570312],"confidence":0.7924414277076721,"helmet":true,"vest":true,"violation":false,"reason":[]}]}
+== challenge_set/images (1).jpeg
+{"workers":1,"violations":0,"details":[{"person_id":0,"bbox":[69.38606262207031,24.088237762451172,367.7935485839844,678.0],"confidence":0.6625043153762817,"helmet":true,"vest":true,"violation":false,"reason":[]}]}
+== challenge_set/images (2).jpeg
+{"workers":1,"violations":0,"details":[{"person_id":0,"bbox":[66.50025939941406,14.980591773986816,422.25042724609375,604.0],"confidence":0.7789306640625,"helmet":true,"vest":true,"violation":false,"reason":[]}]}
+== challenge_set/images.jpeg
+{"workers":1,"violations":0,"details":[{"person_id":0,"bbox":[67.49160766601562,25.276756286621094,378.9456481933594,701.0],"confidence":0.7301408648490906,"helmet":true,"vest":true,"violation":false,"reason":[]}]}
+== challenge_set/istockphoto-538064197-612x612.jpg
+{"workers":1,"violations":0,"details":[{"person_id":0,"bbox":[109.25279235839844,17.91649627685547,311.3554992675781,609.4431762695312],"confidence":0.607272207736969,"helmet":true,"vest":true,"violation":false,"reason":[]}]}
+== challenge_set/test.jpg
+{"workers":1,"violations":1,"details":[{"person_id":0,"bbox":[787.2811279296875,111.3687515258789,3447.5234375,5612.80859375],"confidence":0.6867915391921997,"helmet":false,"vest":false,"violation":true,"reason":["no_helmet","no_vest"]}]}
