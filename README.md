@@ -9,19 +9,7 @@ weights and share the compliance rules in `src/compliance.py`. Streamlit runs
 inference directly and displays annotated results. FastAPI returns JSON to API
 clients.
 
-```mermaid
-flowchart TD
-    T["Training notebook"] --> W["Trained weights: api/best.pt"]
-    U["Image upload"] --> S["Streamlit UI"]
-    U --> A["FastAPI /predict"]
-    S --> Y["YOLOv8 detection"]
-    A --> Y
-    W --> Y
-    Y --> D["Person, helmet and vest detections"]
-    D --> C["Compliance rules: match PPE to each person"]
-    C --> S2["Streamlit: boxes, status and report"]
-    C --> A2["FastAPI: per-worker JSON"]
-```
+![PPE detection architecture showing image input, Streamlit and FastAPI, YOLOv8, compliance rules and results](docs/ppe-architecture.png)
 
 ## Features
 
