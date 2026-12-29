@@ -2,6 +2,27 @@
 
 A computer vision system that detects workers in an image, checks whether each worker wears a **safety helmet** and a **safety vest**, and flags any worker missing either item. It is built with YOLOv8, rule-based per-worker compliance logic, and a Dockerized FastAPI service.
 
+## Architecture
+
+The Streamlit app and FastAPI endpoint each run YOLOv8 using the same trained
+weights and share the compliance rules in `src/compliance.py`. Streamlit runs
+inference directly and displays annotated results. FastAPI returns JSON to API
+clients.
+
+```mermaid
+flowchart TD
+    T["Training notebook"] --> W["Trained weights: api/best.pt"]
+    U["Image upload"] --> S["Streamlit UI"]
+    U --> A["FastAPI /predict"]
+    S --> Y["YOLOv8 detection"]
+    A --> Y
+    W --> Y
+    Y --> D["Person, helmet and vest detections"]
+    D --> C["Compliance rules: match PPE to each person"]
+    C --> S2["Streamlit: boxes, status and report"]
+    C --> A2["FastAPI: per-worker JSON"]
+```
+
 ## Features
 
 - Fine-tuned YOLOv8 detector for Person, helmet, and vest
